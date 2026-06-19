@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA Dynamics - High-growth AI and digital product agency.">
+    <title>AURA Dynamics | Enterprise AI & Digital Design</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Page Loader -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">▲</span>AURA<span class="logo-light">Dynamics</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Dark Mode">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="moon-icon"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="sun-icon"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+            </nav>
+
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text-wrapper reveal">
+                <span class="badge">Next-Gen Digital Solutions</span>
+                <h1 class="hero-title">Shaping the Future with <span class="text-gradient">AI & Design</span></h1>
+                <p class="hero-subtitle">We build premium digital products, scalable cloud platforms, and AI-driven experiences for the world's most ambitious brands.</p>
+                <div class="hero-cta">
+                    <a href="#services" class="btn btn-primary">Get Started</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-visual reveal delay-2">
+                <div class="glass-card hero-card" style="padding: 10px; border-radius: 24px;">
+                    <img src="assets/hero.png" alt="AURA Dynamics Digital Innovation" style="width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-container">
+            <div class="about-visual reveal">
+                <div class="image-wrapper">
+                    <img src="assets/img_1.jpg" alt="Team collaborating" class="rounded-img" />
+                    <div class="floating-badge">
+                        <span class="badge-icon">★</span>
+                        <div>
+                            <strong>Award Winning</strong>
+                            <span>Agency 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content reveal delay-2">
+                <h2 class="section-title">Redefining <span class="text-gradient">Digital Boundaries</span></h2>
+                <p class="section-desc">AURA Dynamics is a multidisciplinary tech and design studio. We don't just write code; we craft scalable ecosystems.</p>
+                
+                <div class="tabs">
+                    <button class="tab-btn active" data-target="mission">Our Mission</button>
+                    <button class="tab-btn" data-target="vision">Our Vision</button>
+                </div>
+                <div class="tab-content active" id="mission">
+                    <p>To empower visionary companies by building high-performance, beautiful, and intelligent digital products that solve complex problems.</p>
+                </div>
+                <div class="tab-content" id="vision">
+                    <p>To become the global leader in AI-driven digital transformation, setting new standards for aesthetic and technological excellence.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="250">0</h3>
+                        <p>Projects Done</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="98">0</h3><span>%</span>
+                        <p>Client Success</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="45">0</h3>
+                        <p>AI Models Deployed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="counter" data-target="10">0</h3>
+                        <p>Years of Innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Our <span class="text-gradient">Services</span></h2>
+                <p class="section-desc">Comprehensive end-to-end solutions for the digital age.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card glass-panel reveal">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Cognitive AI Agents</h3>
+                    <p>Custom AI solutions, LLM integrations, and intelligent automation systems to multiply your team's output.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card glass-panel reveal delay-1">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>World-class, user-centric interfaces. We focus on modern aesthetics, micro-interactions, and conversion-optimized flows.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card glass-panel reveal delay-2">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                    </div>
+                    <h3>Cloud Platforms</h3>
+                    <p>Robust, scalable, and secure backend architectures built on AWS, GCP, or Azure for seamless global deployment.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card glass-panel reveal">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <p>Enterprise-grade security audits, penetration testing, and zero-trust architectures for your applications.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card glass-panel reveal delay-1">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <h3>Web3 & Blockchain</h3>
+                    <p>Smart contract development, dApps, and decentralized infrastructure engineering.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card glass-panel reveal delay-2">
+                    <div class="icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>Brand Strategy</h3>
+                    <p>Complete digital rebranding, identity design, and go-to-market strategies for explosive growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="features section-padding">
+        <div class="container">
+            <div class="features-wrapper">
+                <div class="features-text reveal">
+                    <h2 class="section-title">The <span class="text-gradient">AURA Advantage</span></h2>
+                    <p class="section-desc">Why industry leaders trust us with their most critical digital initiatives.</p>
+                    <ul class="feature-list">
+                        <li>
+                            <div class="list-icon">✓</div>
+                            <div>
+                                <h4>Uncompromising Quality</h4>
+                                <p>Pixel-perfect designs and zero-defect code.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="list-icon">✓</div>
+                            <div>
+                                <h4>Agile & Transparent</h4>
+                                <p>Iterative delivery with full visibility into progress.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="list-icon">✓</div>
+                            <div>
+                                <h4>Future-Proof Stack</h4>
+                                <p>Utilizing the latest technologies to ensure longevity.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="features-image reveal delay-2">
+                    <img src="assets/img_2.jpg" alt="Data Analytics" class="rounded-img" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Featured <span class="text-gradient">Work</span></h2>
+                <p class="section-desc">A selection of our recent cutting-edge projects.</p>
+            </div>
+            
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI / Cloud</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX</button>
+                <button class="filter-btn" data-filter="web3">Web3</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item ai reveal" data-category="ai">
+                    <div class="portfolio-img">
+                        <img src="assets/img_3.jpg" alt="Project 1">
+                        <div class="portfolio-overlay">
+                            <h4>Nexus AI Framework</h4>
+                            <p>Enterprise Machine Learning Platform</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item uiux reveal" data-category="uiux">
+                    <div class="portfolio-img">
+                        <img src="assets/img_4.jpg" alt="Project 2">
+                        <div class="portfolio-overlay">
+                            <h4>FinTech Mobile App</h4>
+                            <p>UI/UX Overhaul for Global Bank</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item web3 reveal" data-category="web3">
+                    <div class="portfolio-img">
+                        <img src="assets/img_5.jpg" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <h4>Ether Exchange</h4>
+                            <p>Decentralized Trading Platform</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-item uiux reveal" data-category="uiux">
+                    <div class="portfolio-img">
+                        <img src="assets/img_6.jpg" alt="Project 4">
+                        <div class="portfolio-overlay">
+                            <h4>E-Commerce Dashboard</h4>
+                            <p>Analytics Interface Design</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="portfolio-item ai reveal" data-category="ai">
+                    <div class="portfolio-img">
+                        <img src="assets/img_7.jpg" alt="Project 5">
+                        <div class="portfolio-overlay">
+                            <h4>Neural Network Vision</h4>
+                            <p>Computer Vision API integration</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="portfolio-item web3 reveal" data-category="web3">
+                    <div class="portfolio-img">
+                        <img src="assets/img_8.jpg" alt="Project 6">
+                        <div class="portfolio-overlay">
+                            <h4>NFT Marketplace</h4>
+                            <p>Smart Contracts & Frontend</p>
+                            <a href="#" class="btn-sm">View Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Meet the <span class="text-gradient">Innovators</span></h2>
+                <p class="section-desc">The brilliant minds driving our success.</p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card glass-panel reveal">
+                    <div class="team-img">
+                        <img src="assets/img_9.jpg" alt="CEO">
+                        <div class="team-socials">
+                            <a href="#">ln</a>
+                            <a href="#">tw</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Marcus Chen</h4>
+                        <p>CEO & Founder</p>
+                    </div>
+                </div>
+                <!-- Member 2 -->
+                <div class="team-card glass-panel reveal delay-1">
+                    <div class="team-img">
+                        <img src="assets/img_10.jpg" alt="CTO">
+                        <div class="team-socials">
+                            <a href="#">ln</a>
+                            <a href="#">tw</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Sarah Jenkins</h4>
+                        <p>Chief Technology Officer</p>
+                    </div>
+                </div>
+                <!-- Member 3 -->
+                <div class="team-card glass-panel reveal delay-2">
+                    <div class="team-img">
+                        <img src="assets/img_11.jpg" alt="Head of Design">
+                        <div class="team-socials">
+                            <a href="#">ln</a>
+                            <a href="#">db</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>David Alaba</h4>
+                        <p>Head of Design</p>
+                    </div>
+                </div>
+                <!-- Member 4 -->
+                <div class="team-card glass-panel reveal delay-3">
+                    <div class="team-img">
+                        <img src="assets/img_12.jpg" alt="Lead Engineer">
+                        <div class="team-socials">
+                            <a href="#">ln</a>
+                            <a href="#">gh</a>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h4>Elena Rostova</h4>
+                        <p>Lead AI Engineer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Client <span class="text-gradient">Success Stories</span></h2>
+            </div>
+            
+            <div class="testimonial-slider-container reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide glass-panel">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"AURA Dynamics completely transformed our enterprise infrastructure. Their AI implementation increased our efficiency by 300% within the first quarter."</p>
+                        <div class="client-info">
+                            <img src="assets/img_13.jpg" alt="Client 1">
+                            <div>
+                                <h4>James Wilson</h4>
+                                <p>VP of Engineering, TechCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide glass-panel">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"The UI/UX design provided by AURA was nothing short of revolutionary. Our user engagement metrics skyrocketed immediately post-launch."</p>
+                        <div class="client-info">
+                            <img src="assets/img_14.jpg" alt="Client 2">
+                            <div>
+                                <h4>Amanda Pierce</h4>
+                                <p>CMO, FinFlow</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide glass-panel">
+                        <div class="stars">★★★★★</div>
+                        <p class="review-text">"Flawless execution from start to finish. A true partner in digital innovation, bringing unmatched technical depth and aesthetic vision."</p>
+                        <div class="client-info">
+                            <img src="assets/img_15.jpg" alt="Client 3">
+                            <div>
+                                <h4>Michael Chang</h4>
+                                <p>Founder, Web3 Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section-padding">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+            <div class="accordion-container reveal">
+                <div class="accordion-item">
+                    <button class="accordion-header">What is your typical project timeline? <span class="icon">+</span></button>
+                    <div class="accordion-content">
+                        <p>Most UI/UX design projects take 4-6 weeks, while full-stack development and AI integrations usually span 3-6 months depending on complexity.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">Do you provide ongoing support after launch? <span class="icon">+</span></button>
+                    <div class="accordion-content">
+                        <p>Yes, we offer comprehensive SLA packages including 24/7 monitoring, security patches, and continuous feature iterations.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">What technologies do you specialize in? <span class="icon">+</span></button>
+                    <div class="accordion-content">
+                        <p>We specialize in modern stacks including React, Node.js, Python for AI/ML, AWS/GCP, and various Blockchain protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog section-padding bg-alt">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Latest <span class="text-gradient">Insights</span></h2>
+                <p class="section-desc">Thoughts, trends, and tutorials from our experts.</p>
+            </div>
+            
+            <div class="blog-grid">
+                <!-- Article 1 -->
+                <article class="blog-card glass-panel reveal">
+                    <div class="blog-img">
+                        <img src="assets/img_16.jpg" alt="AI Trends">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>June 15, 2026</span> • <span>AI Technology</span>
+                        </div>
+                        <h3>The Future of Generative UI</h3>
+                        <p>How LLMs are changing the way we dynamically generate user interfaces in real-time.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                <!-- Article 2 -->
+                <article class="blog-card glass-panel reveal delay-1">
+                    <div class="blog-img">
+                        <img src="assets/img_17.jpg" alt="Code">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>June 10, 2026</span> • <span>Development</span>
+                        </div>
+                        <h3>Scaling Micro-frontends</h3>
+                        <p>A comprehensive guide to building scalable frontend architectures for enterprise teams.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+                <!-- Article 3 -->
+                <article class="blog-card glass-panel reveal delay-2">
+                    <div class="blog-img">
+                        <img src="assets/img_18.jpg" alt="Design">
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>June 05, 2026</span> • <span>Design</span>
+                        </div>
+                        <h3>Mastering Glassmorphism in 2026</h3>
+                        <p>Modern techniques to achieve performant blur effects across all browsers and devices.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container contact-container">
+            <div class="contact-info reveal">
+                <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+                <p class="section-desc">Ready to start your next big project? Get in touch with our experts today.</p>
+                
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="icon">📍</div>
+                        <div>
+                            <h4>Our Office</h4>
+                            <p>Vattanac Capital Tower, Level 7<br>Preah Monivong Blvd, Phnom Penh, Cambodia</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon">📧</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@auradynamics.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="icon">📞</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-placeholder mt-4" style="border-radius: 12px; overflow: hidden; border: 1px solid var(--glass-border); box-shadow: var(--glass-shadow);">
+                    <!-- Embedded Google Map -->
+                    <iframe src="https://maps.google.com/maps?q=Vattanac+Capital+Tower,+Phnom+Penh,+Cambodia&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0; display: block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            
+            <div class="contact-form-container glass-panel reveal delay-2">
+                <form id="contactForm" class="contact-form">
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                        <span class="error-msg" id="nameError">Please enter your name</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@company.com">
+                        <span class="error-msg" id="emailError">Please enter a valid email</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="+855 000-000-000">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" rows="5" required placeholder="Tell us about your project..."></textarea>
+                        <span class="error-msg" id="msgError">Please enter a message</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    <div class="success-msg" id="formSuccess">Message sent successfully! We'll be in touch soon.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">▲</span>AURA<span class="logo-light">Dynamics</span>
+                    </a>
+                    <p>Pioneering the next generation of digital products through artificial intelligence, premium design, and scalable engineering.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">tw</a>
+                        <a href="#" aria-label="LinkedIn">ln</a>
+                        <a href="#" aria-label="GitHub">gh</a>
+                        <a href="#" aria-label="Dribbble">db</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Careers</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">AI Agents</a></li>
+                        <li><a href="#">UI/UX Design</a></li>
+                        <li><a href="#">Cloud Architecture</a></li>
+                        <li><a href="#">Web3 Solutions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to our newsletter for the latest tech insights.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" id="newsEmail" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-icon-submit">→</button>
+                    </form>
+                    <div class="newsletter-success" id="newsSuccess">Subscribed!</div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Dynamics. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
